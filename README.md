@@ -1,4 +1,4 @@
-# Reading Guide: misconfigured_network.tf vs properly_configured_network.tf
+# Terraform Review Guide: misconfigured_network.tf vs properly_configured_network.tf
 
 Open both files side by side. Same resource names, same IPs, in both files — so anywhere they differ *is* the fix. Below is the map of every resource: what it's named, what address it owns, and which route table governs it.
 
